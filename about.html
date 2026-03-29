@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Exceed Crop Science</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="/tailwind-config.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+</head>
+<body class="font-sans text-gray-800 antialiased bg-gray-50">
+
+    <!-- Navbar -->
+    <nav x-data="{ open: false }" class="bg-white shadow-md sticky top-0 z-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between h-20 items-center">
+        <a href="/" class="flex flex-col"><span class="text-2xl font-bold text-primary">Exceed Crop Science</span><span class="text-xs text-soil font-medium">Nurturing Growth | Cultivating Trust</span></a>
+        <div class="hidden md:flex space-x-6 items-center">
+          <a href="/" class="text-gray-700 hover:text-primary font-medium">Home</a>
+          <a href="/about.html" class="text-primary font-bold">About Us</a>
+          <a href="/products.html" class="text-gray-700 hover:text-primary font-medium">Products</a>
+          <a href="/shop.html" class="text-gray-700 hover:text-primary font-medium">Shop</a>
+          <a href="/stories.html" class="text-gray-700 hover:text-primary font-medium">Success Stories</a>
+          <a href="/blog.html" class="text-gray-700 hover:text-primary font-medium">Blog</a>
+          <a href="/contact.html" class="text-gray-700 hover:text-primary font-medium">Contact</a>
+          <a href="/contact.html" class="bg-accent text-soil px-5 py-2 rounded-md font-bold hover:bg-yellow-500 shadow-sm transition">Get Quote</a>
+        </div>
+        <button @click="open = !open" class="md:hidden text-gray-700"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      </div>
+      <div x-show="open" class="md:hidden bg-white border-t px-2 pt-2 pb-3 space-y-1">
+        <a href="/" class="block px-3 py-2 text-gray-700 hover:text-primary">Home</a>
+        <a href="/about.html" class="block px-3 py-2 text-primary font-bold">About Us</a>
+        <a href="/products.html" class="block px-3 py-2 text-gray-700 hover:text-primary">Products</a>
+        <a href="/shop.html" class="block px-3 py-2 text-gray-700 hover:text-primary">Shop</a>
+        <a href="/stories.html" class="block px-3 py-2 text-gray-700 hover:text-primary">Success Stories</a>
+        <a href="/blog.html" class="block px-3 py-2 text-gray-700 hover:text-primary">Blog</a>
+        <a href="/contact.html" class="block px-3 py-2 text-gray-700 hover:text-primary">Contact</a>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="bg-primary text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">Founded by an Agri-Science Technocrat with 30+ Years Experience</h1>
+            <p class="text-xl text-green-100 max-w-3xl mx-auto">Committed to revolutionizing Indian agriculture through scientific formulation and uncompromising quality.</p>
+        </div>
+    </section>
+
+    <!-- Story & Mission -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-3xl font-bold text-primary mb-6">Our Story</h2>
+                <p class="text-gray-600 mb-4 leading-relaxed">Founded in 2013, Exceed Crop Science Private Limited was born out of a profound understanding of the challenges faced by Indian farmers. With an advanced manufacturing facility located in Hubli, Karnataka, we have grown into a trusted name in the agricultural sector.</p>
+                <p class="text-gray-600 mb-4 leading-relaxed">Our state-of-the-art plant boasts a production capacity of 240 MT/day for granulated fertilizers, ensuring we meet the growing demands of farmers across South India without ever compromising on quality.</p>
+                
+                <div class="mt-8 grid grid-cols-2 gap-6">
+                    <div class="bg-gray-50 p-6 rounded-lg border-l-4 border-accent">
+                        <h3 class="font-bold text-xl text-gray-900 mb-2">Our Mission</h3>
+                        <p class="text-sm text-gray-600">To empower farmers with scientifically formulated, high-quality agricultural inputs that maximize yield and profitability while preserving soil health.</p>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg border-l-4 border-primary">
+                        <h3 class="font-bold text-xl text-gray-900 mb-2">Our Vision</h3>
+                        <p class="text-sm text-gray-600">To be the most trusted partner for Indian farmers, leading the transition towards sustainable and highly productive agriculture.</p>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <img src="https://images.unsplash.com/photo-1589923188900-85dae523342b?auto=format&fit=crop&q=80&w=800" alt="Factory Operations" class="rounded-xl shadow-xl w-full">
+            </div>
+        </div>
+    </section>
+
+    <!-- Leadership -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-primary mb-12">Our Leadership</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-sm text-center border border-gray-100">
+                    <div class="w-24 h-24 bg-gray-200 rounded-full mx-auto mb-4 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=200" alt="Mr. Nagaraja MP" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900">Mr. Nagaraja MP</h3>
+                    <p class="text-primary font-medium mb-4">Managing Director</p>
+                    <p class="text-sm text-gray-600">Agri-Science Technocrat with over 30 years of deep expertise in fertilizer formulation and agricultural innovation.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-sm text-center border border-gray-100">
+                    <div class="w-24 h-24 bg-gray-200 rounded-full mx-auto mb-4 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=200" alt="Mr. Chandrashekar" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900">Mr. Chandrashekar</h3>
+                    <p class="text-primary font-medium mb-4">Director</p>
+                    <p class="text-sm text-gray-600">Spearheading operations and ensuring our 240 MT/day capacity runs with unmatched efficiency and quality control.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-sm text-center border border-gray-100">
+                    <div class="w-24 h-24 bg-gray-200 rounded-full mx-auto mb-4 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=200" alt="Mrs. Rekha Nagaraja MP" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900">Mrs. Rekha Nagaraja MP</h3>
+                    <p class="text-primary font-medium mb-4">Director</p>
+                    <p class="text-sm text-gray-600">Driving corporate strategy, sustainability initiatives, and farmer outreach programs across South India.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+      <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div><h3 class="text-2xl font-bold text-accent mb-4">Exceed Crop Science</h3><p class="text-sm text-gray-400">240 MT/Day Granulated Fertilizers Manufacturer based in Hubli, Karnataka.</p></div>
+        <div><h4 class="text-lg font-semibold mb-4 text-white">Quick Links</h4><ul class="space-y-2 text-sm text-gray-400"><li><a href="/about.html" class="hover:text-accent">About Us</a></li><li><a href="/products.html" class="hover:text-accent">Products</a></li><li><a href="/shop.html" class="hover:text-accent">Shop & Enquiry</a></li><li><a href="/contact.html" class="hover:text-accent">Contact</a></li></ul></div>
+        <div><h4 class="text-lg font-semibold mb-4 text-white">Contact Us</h4><ul class="space-y-3 text-sm text-gray-400"><li>#216 & 217(P), KIADB Industrial Area, Hubli – 580025</li><li>0836 2970866</li><li>exceedcropsciencepvtltd@gmail.com</li></ul></div>
+        <div><h4 class="text-lg font-semibold mb-4 text-white">Location</h4><div class="h-32 bg-gray-800 rounded"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3846.666170668988!2d75.08778131536643!3d15.394600989299486!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" loading="lazy"></iframe></div></div>
+      </div>
+      <div class="max-w-7xl mx-auto px-4 mt-12 pt-8 border-t border-gray-800 text-center text-sm text-gray-500">&copy; 2026 Exceed Crop Science Private Limited.</div>
+    </footer>
+</body>
+</html>

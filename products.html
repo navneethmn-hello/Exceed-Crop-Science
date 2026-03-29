@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | Exceed Crop Science</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="/tailwind-config.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <script src="/shared.js"></script>
+</head>
+<body class="font-sans text-gray-800 antialiased bg-gray-50">
+
+    <!-- Navbar -->
+    <nav x-data="{ open: false }" class="bg-white shadow-md sticky top-0 z-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between h-20 items-center">
+        <a href="/" class="flex flex-col"><span class="text-2xl font-bold text-primary">Exceed Crop Science</span><span class="text-xs text-soil font-medium">Nurturing Growth | Cultivating Trust</span></a>
+        <div class="hidden md:flex space-x-6 items-center">
+          <a href="/" class="text-gray-700 hover:text-primary font-medium">Home</a>
+          <a href="/about.html" class="text-gray-700 hover:text-primary font-medium">About Us</a>
+          <a href="/products.html" class="text-primary font-bold">Products</a>
+          <a href="/shop.html" class="text-gray-700 hover:text-primary font-medium">Shop</a>
+          <a href="/stories.html" class="text-gray-700 hover:text-primary font-medium">Success Stories</a>
+          <a href="/blog.html" class="text-gray-700 hover:text-primary font-medium">Blog</a>
+          <a href="/contact.html" class="text-gray-700 hover:text-primary font-medium">Contact</a>
+          <a href="/contact.html" class="bg-accent text-soil px-5 py-2 rounded-md font-bold hover:bg-yellow-500 shadow-sm transition">Get Quote</a>
+        </div>
+        <button @click="open = !open" class="md:hidden text-gray-700"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      </div>
+      <div x-show="open" class="md:hidden bg-white border-t px-2 pt-2 pb-3 space-y-1">
+        <a href="/" class="block px-3 py-2 text-gray-700 hover:text-primary">Home</a>
+        <a href="/about.html" class="block px-3 py-2 text-gray-700 hover:text-primary">About Us</a>
+        <a href="/products.html" class="block px-3 py-2 text-primary font-bold">Products</a>
+        <a href="/shop.html" class="block px-3 py-2 text-gray-700 hover:text-primary">Shop</a>
+        <a href="/stories.html" class="block px-3 py-2 text-gray-700 hover:text-primary">Success Stories</a>
+        <a href="/blog.html" class="block px-3 py-2 text-gray-700 hover:text-primary">Blog</a>
+        <a href="/contact.html" class="block px-3 py-2 text-gray-700 hover:text-primary">Contact</a>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="bg-primary text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">Our Premium Product Range</h1>
+            <p class="text-xl text-green-100 max-w-3xl mx-auto">Scientifically formulated fertilizers, micronutrients, and bio-stimulants designed for Karnataka's unique soil profiles.</p>
+        </div>
+    </section>
+
+    <!-- Products with Tabs -->
+    <section class="py-16 bg-white" x-data="{ activeTab: 'npk' }">
+        <div class="max-w-7xl mx-auto px-4">
+            <!-- Tabs -->
+            <div class="flex flex-wrap border-b border-gray-200 mb-12">
+                <button @click="activeTab = 'npk'" :class="{'border-primary text-primary font-bold': activeTab === 'npk', 'border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300': activeTab !== 'npk'}" class="whitespace-nowrap py-4 px-6 border-b-2 font-medium text-lg transition">NPK Granulated</button>
+                <button @click="activeTab = 'water'" :class="{'border-primary text-primary font-bold': activeTab === 'water', 'border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300': activeTab !== 'water'}" class="whitespace-nowrap py-4 px-6 border-b-2 font-medium text-lg transition">Water Soluble</button>
+                <button @click="activeTab = 'soil'" :class="{'border-primary text-primary font-bold': activeTab === 'soil', 'border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300': activeTab !== 'soil'}" class="whitespace-nowrap py-4 px-6 border-b-2 font-medium text-lg transition">Soil Conditioners</button>
+                <button @click="activeTab = 'micro'" :class="{'border-primary text-primary font-bold': activeTab === 'micro', 'border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300': activeTab !== 'micro'}" class="whitespace-nowrap py-4 px-6 border-b-2 font-medium text-lg transition">Micro Nutrients</button>
+                <button @click="activeTab = 'organic'" :class="{'border-primary text-primary font-bold': activeTab === 'organic', 'border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300': activeTab !== 'organic'}" class="whitespace-nowrap py-4 px-6 border-b-2 font-medium text-lg transition">Organic & Bio-Stimulants</button>
+            </div>
+
+            <!-- NPK Granulated -->
+            <div x-show="activeTab === 'npk'" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gray-50 rounded-xl border border-gray-200 overflow-hidden hover:shadow-lg transition">
+                    <img src="https://images.unsplash.com/photo-1628352081506-83c43123ed6d?auto=format&fit=crop&q=80&w=600" alt="Airavat 20-20-20" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-primary mb-2">Airavat 20-20-20</h3>
+                        <p class="text-gray-600 mb-4">Balanced NPK for vigorous vegetative growth and robust root development.</p>
+                        <ul class="list-disc list-inside text-sm text-gray-700 mb-6 space-y-1">
+                            <li>20% Nitrogen, 20% Phosphorus, 20% Potassium</li>
+                            <li>Ideal for basal application</li>
+                            <li>Enhances overall crop yield by 25%</li>
+                        </ul>
+                        <div class="flex space-x-2">
+                            <a href="/shop.html" class="flex-1 bg-primary text-white text-center py-2 rounded font-bold hover:bg-green-800 transition">Add to Enquiry</a>
+                            <button class="flex-1 border border-primary text-primary text-center py-2 rounded font-bold hover:bg-green-50 transition">Brochure</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-50 rounded-xl border border-gray-200 overflow-hidden hover:shadow-lg transition">
+                    <img src="https://images.unsplash.com/photo-1628352081506-83c43123ed6d?auto=format&fit=crop&q=80&w=600" alt="Airavat 10-26-26" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-primary mb-2">Airavat 10-26-26</h3>
+                        <p class="text-gray-600 mb-4">High Phosphorus and Potassium blend for superior flowering and fruiting stages.</p>
+                        <ul class="list-disc list-inside text-sm text-gray-700 mb-6 space-y-1">
+                            <li>10% Nitrogen, 26% Phosphorus, 26% Potassium</li>
+                            <li>Improves fruit size and quality</li>
+                            <li>Perfect for sugarcane and horticulture</li>
+                        </ul>
+                        <div class="flex space-x-2">
+                            <a href="/shop.html" class="flex-1 bg-primary text-white text-center py-2 rounded font-bold hover:bg-green-800 transition">Add to Enquiry</a>
+                            <button class="flex-1 border border-primary text-primary text-center py-2 rounded font-bold hover:bg-green-50 transition">Brochure</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Soil Conditioners -->
+            <div x-show="activeTab === 'soil'" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" style="display: none;">
+                <div class="bg-gray-50 rounded-xl border border-gray-200 overflow-hidden hover:shadow-lg transition">
+                    <img src="https://images.unsplash.com/photo-1592982537447-6f2a6a0a40d4?auto=format&fit=crop&q=80&w=600" alt="Setwell" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-primary mb-2">Setwell</h3>
+                        <p class="text-gray-600 mb-4">Premium soil conditioner that restores soil health and improves water retention.</p>
+                        <ul class="list-disc list-inside text-sm text-gray-700 mb-6 space-y-1">
+                            <li>Balances soil pH levels</li>
+                            <li>Increases microbial activity</li>
+                            <li>Highly recommended for black soils</li>
+                        </ul>
+                        <div class="flex space-x-2">
+                            <a href="/shop.html" class="flex-1 bg-primary text-white text-center py-2 rounded font-bold hover:bg-green-800 transition">Add to Enquiry</a>
+                            <button class="flex-1 border border-primary text-primary text-center py-2 rounded font-bold hover:bg-green-50 transition">Brochure</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Micro Nutrients -->
+            <div x-show="activeTab === 'micro'" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" style="display: none;">
+                <div class="bg-gray-50 rounded-xl border border-gray-200 overflow-hidden hover:shadow-lg transition">
+                    <img src="https://images.unsplash.com/photo-1586771107445-d3af28453489?auto=format&fit=crop&q=80&w=600" alt="Zinc 21%" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-primary mb-2">Zinc 21%</h3>
+                        <p class="text-gray-600 mb-4">Essential micronutrient for enzyme activation and protein synthesis.</p>
+                        <ul class="list-disc list-inside text-sm text-gray-700 mb-6 space-y-1">
+                            <li>Prevents zinc deficiency</li>
+                            <li>Boosts crop immunity</li>
+                            <li>100% water soluble</li>
+                        </ul>
+                        <div class="flex space-x-2">
+                            <a href="/shop.html" class="flex-1 bg-primary text-white text-center py-2 rounded font-bold hover:bg-green-800 transition">Add to Enquiry</a>
+                            <button class="flex-1 border border-primary text-primary text-center py-2 rounded font-bold hover:bg-green-50 transition">Brochure</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+      <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div><h3 class="text-2xl font-bold text-accent mb-4">Exceed Crop Science</h3><p class="text-sm text-gray-400">240 MT/Day Granulated Fertilizers Manufacturer based in Hubli, Karnataka.</p></div>
+        <div><h4 class="text-lg font-semibold mb-4 text-white">Quick Links</h4><ul class="space-y-2 text-sm text-gray-400"><li><a href="/about.html" class="hover:text-accent">About Us</a></li><li><a href="/products.html" class="hover:text-accent">Products</a></li><li><a href="/shop.html" class="hover:text-accent">Shop & Enquiry</a></li><li><a href="/contact.html" class="hover:text-accent">Contact</a></li></ul></div>
+        <div><h4 class="text-lg font-semibold mb-4 text-white">Contact Us</h4><ul class="space-y-3 text-sm text-gray-400"><li>#216 & 217(P), KIADB Industrial Area, Hubli – 580025</li><li>0836 2970866</li><li>exceedcropsciencepvtltd@gmail.com</li></ul></div>
+        <div><h4 class="text-lg font-semibold mb-4 text-white">Location</h4><div class="h-32 bg-gray-800 rounded"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3846.666170668988!2d75.08778131536643!3d15.394600989299486!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" loading="lazy"></iframe></div></div>
+      </div>
+      <div class="max-w-7xl mx-auto px-4 mt-12 pt-8 border-t border-gray-800 text-center text-sm text-gray-500">&copy; 2026 Exceed Crop Science Private Limited.</div>
+    </footer>
+</body>
+</html>

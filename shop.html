@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop & Bulk Enquiry | Exceed Crop Science</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="/tailwind-config.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <script src="/shared.js"></script>
+</head>
+<body class="font-sans text-gray-800 antialiased bg-gray-50">
+
+    <!-- Navbar -->
+    <nav x-data="{ open: false }" class="bg-white shadow-md sticky top-0 z-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between h-20 items-center">
+        <a href="/" class="flex flex-col"><span class="text-2xl font-bold text-primary">Exceed Crop Science</span><span class="text-xs text-soil font-medium">Nurturing Growth | Cultivating Trust</span></a>
+        <div class="hidden md:flex space-x-6 items-center">
+          <a href="/" class="text-gray-700 hover:text-primary font-medium">Home</a>
+          <a href="/about.html" class="text-gray-700 hover:text-primary font-medium">About Us</a>
+          <a href="/products.html" class="text-gray-700 hover:text-primary font-medium">Products</a>
+          <a href="/shop.html" class="text-primary font-bold">Shop</a>
+          <a href="/stories.html" class="text-gray-700 hover:text-primary font-medium">Success Stories</a>
+          <a href="/blog.html" class="text-gray-700 hover:text-primary font-medium">Blog</a>
+          <a href="/contact.html" class="text-gray-700 hover:text-primary font-medium">Contact</a>
+          <div class="relative" x-data>
+              <button class="text-gray-700 hover:text-primary flex items-center">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                  <span x-text="$store.cart.count" class="absolute -top-2 -right-2 bg-accent text-soil text-xs font-bold px-1.5 py-0.5 rounded-full">0</span>
+              </button>
+          </div>
+        </div>
+        <button @click="open = !open" class="md:hidden text-gray-700"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      </div>
+      <div x-show="open" class="md:hidden bg-white border-t px-2 pt-2 pb-3 space-y-1">
+        <a href="/" class="block px-3 py-2 text-gray-700 hover:text-primary">Home</a>
+        <a href="/shop.html" class="block px-3 py-2 text-primary font-bold">Shop</a>
+      </div>
+    </nav>
+
+    <section class="max-w-7xl mx-auto px-4 py-12 flex flex-col lg:flex-row gap-12" x-data>
+        <!-- Product Grid -->
+        <div class="lg:w-2/3">
+            <h1 class="text-3xl font-bold text-primary mb-8">Bulk Enquiry & Shop</h1>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Item 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 flex flex-col">
+                    <img src="https://images.unsplash.com/photo-1628352081506-83c43123ed6d?auto=format&fit=crop&q=80&w=400" alt="Airavat 20-20-20" class="w-full h-40 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-bold text-gray-900">Airavat 20-20-20</h3>
+                    <p class="text-sm text-gray-500 mb-4">NPK Granulated Fertilizer (50kg Bag)</p>
+                    <p class="text-primary font-bold mb-4">Contact for Best Price</p>
+                    <button @click="$store.cart.add({id: 1, name: 'Airavat 20-20-20'})" class="mt-auto w-full bg-primary text-white py-2 rounded font-bold hover:bg-green-800 transition">Add to Enquiry List</button>
+                </div>
+                <!-- Item 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 flex flex-col">
+                    <img src="https://images.unsplash.com/photo-1592982537447-6f2a6a0a40d4?auto=format&fit=crop&q=80&w=400" alt="Setwell" class="w-full h-40 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-bold text-gray-900">Setwell Soil Conditioner</h3>
+                    <p class="text-sm text-gray-500 mb-4">Premium Soil Health Enhancer (25kg Bag)</p>
+                    <p class="text-primary font-bold mb-4">Contact for Best Price</p>
+                    <button @click="$store.cart.add({id: 2, name: 'Setwell Soil Conditioner'})" class="mt-auto w-full bg-primary text-white py-2 rounded font-bold hover:bg-green-800 transition">Add to Enquiry List</button>
+                </div>
+                <!-- Item 3 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 flex flex-col">
+                    <img src="https://images.unsplash.com/photo-1586771107445-d3af28453489?auto=format&fit=crop&q=80&w=400" alt="Zinc 21%" class="w-full h-40 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-bold text-gray-900">Zinc 21%</h3>
+                    <p class="text-sm text-gray-500 mb-4">Micro Nutrient (10kg Bag)</p>
+                    <p class="text-primary font-bold mb-4">Contact for Best Price</p>
+                    <button @click="$store.cart.add({id: 3, name: 'Zinc 21%'})" class="mt-auto w-full bg-primary text-white py-2 rounded font-bold hover:bg-green-800 transition">Add to Enquiry List</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mini Cart & Form -->
+        <div class="lg:w-1/3">
+            <div class="bg-white p-8 rounded-xl shadow-lg border border-gray-100 sticky top-28">
+                <h2 class="text-2xl font-bold text-primary mb-6">Your Enquiry List</h2>
+                
+                <template x-if="$store.cart.items.length === 0">
+                    <p class="text-gray-500 mb-6 italic">Your list is empty. Add products to request a bulk quote.</p>
+                </template>
+                
+                <ul class="space-y-3 mb-6">
+                    <template x-for="item in $store.cart.items" :key="item.id">
+                        <li class="flex justify-between items-center bg-gray-50 p-3 rounded border">
+                            <span x-text="item.name" class="font-medium text-sm"></span>
+                            <button @click="$store.cart.remove(item.id)" class="text-red-500 hover:text-red-700 text-sm font-bold">&times; Remove</button>
+                        </li>
+                    </template>
+                </ul>
+
+                <form action="https://formspree.io/f/placeholder" method="POST" class="space-y-4">
+                    <!-- Replace with your Formspree or Make.com webhook -->
+                    <input type="hidden" name="products" :value="JSON.stringify($store.cart.items)">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Full Name</label>
+                        <input type="text" name="name" class="w-full px-4 py-2 border rounded focus:ring-primary focus:border-primary" required>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">WhatsApp Number</label>
+                        <input type="tel" name="phone" class="w-full px-4 py-2 border rounded focus:ring-primary focus:border-primary" required>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Crop Type</label>
+                            <input type="text" name="crop" class="w-full px-4 py-2 border rounded focus:ring-primary focus:border-primary">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Acreage</label>
+                            <input type="text" name="acreage" class="w-full px-4 py-2 border rounded focus:ring-primary focus:border-primary">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">City / District</label>
+                        <input type="text" name="city" class="w-full px-4 py-2 border rounded focus:ring-primary focus:border-primary" required>
+                    </div>
+                    <button type="submit" class="w-full bg-accent text-soil font-bold py-3 rounded hover:bg-yellow-500 transition text-lg mt-4" :disabled="$store.cart.items.length === 0" :class="{'opacity-50 cursor-not-allowed': $store.cart.items.length === 0}">Request Bulk Quote</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+      <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div><h3 class="text-2xl font-bold text-accent mb-4">Exceed Crop Science</h3><p class="text-sm text-gray-400">240 MT/Day Granulated Fertilizers Manufacturer based in Hubli, Karnataka.</p></div>
+        <div><h4 class="text-lg font-semibold mb-4 text-white">Quick Links</h4><ul class="space-y-2 text-sm text-gray-400"><li><a href="/about.html" class="hover:text-accent">About Us</a></li><li><a href="/products.html" class="hover:text-accent">Products</a></li><li><a href="/shop.html" class="hover:text-accent">Shop & Enquiry</a></li><li><a href="/contact.html" class="hover:text-accent">Contact</a></li></ul></div>
+        <div><h4 class="text-lg font-semibold mb-4 text-white">Contact Us</h4><ul class="space-y-3 text-sm text-gray-400"><li>#216 & 217(P), KIADB Industrial Area, Hubli – 580025</li><li>0836 2970866</li><li>exceedcropsciencepvtltd@gmail.com</li></ul></div>
+        <div><h4 class="text-lg font-semibold mb-4 text-white">Location</h4><div class="h-32 bg-gray-800 rounded"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3846.666170668988!2d75.08778131536643!3d15.394600989299486!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" loading="lazy"></iframe></div></div>
+      </div>
+      <div class="max-w-7xl mx-auto px-4 mt-12 pt-8 border-t border-gray-800 text-center text-sm text-gray-500">&copy; 2026 Exceed Crop Science Private Limited.</div>
+    </footer>
+</body>
+</html>
